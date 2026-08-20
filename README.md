@@ -98,13 +98,6 @@ flutter pub get
 flutter run
 ```
 
----
-
-## 📱 Capturas de pantalla
-
-> *(Agrega aquí capturas de la app una vez instalada)*
-
----
 
 ## 📋 Permisos de Android requeridos
 
@@ -119,7 +112,7 @@ flutter run
 
 ## 👨‍💻 Autor
 
-Desarrollado como proyecto de aplicaciones móviles.
+Desarrollado por Cristopher Luna
 
 ---
 
